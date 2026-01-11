@@ -1,0 +1,25 @@
+{
+    "label": "Run C Program",
+    "type": "shell",
+    "command": "gcc",
+    "args": [
+        "${file}",
+        "-o",
+        "${fileBasenameNoExtension}.exe",
+        "&&",
+        "${fileBasenameNoExtension}.exe"
+    ],
+    "group": {
+        "kind": "build",
+        "isDefault": true
+    },
+    "presentation": {
+        "echo": false,          // 👈 hides the big command line
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": false,
+        "clear": true           // 👈 clears old stuff for a clean output
+    },
+    "problemMatcher": []
+}
